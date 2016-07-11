@@ -10,9 +10,13 @@ This tutorial demonstrates how to create a simple widget that runs in NodeJS and
 ## Step 1: Create a Widget
 This widget will be written in NodeJS. It will sit listening for changes to a given database reference and act on those changes.
 
-Create a directory for the project and initialize the project using ```npm init```.
+Create a directory for the project and initialize the project using:
 
-Install the Firebase dependency. For now use version 2.4.1: ```npm install --save firebase@2.4.1```
+```npm init```.
+
+Install the Firebase dependency. For now use version 2.4.1 because of [this issue](https://groups.google.com/forum/#!searchin/firebase-talk/Firebase$203$20Auth$20as$20a$20Client$20on$20NodeJS/firebase-talk/_6Rhro3zBbk/3sTvmPKwGgAJ).
+
+```npm install --save firebase@2.4.1```
 
 Create the javascript code file (probably index.js)
 ```
