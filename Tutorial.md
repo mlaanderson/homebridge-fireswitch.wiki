@@ -77,7 +77,7 @@ On your homebridge server install the homebridge-fireswitch plugin: ```sudo npm 
     "accessories": [
         {
             "accessory": "FireSwitch",
-            "name": "Test",
+            "name": "Firebase Switch",
             "description": "Testing the FireSwitch",
             "server": "https://myfirebaseurl.firebaseio.com/",
             "path": "{$uid}/command",
@@ -95,5 +95,7 @@ On your homebridge server install the homebridge-fireswitch plugin: ```sudo npm 
 
 ## Step 4: Run Homebridge
 ``` homebridge ```
+
 If you have not already connected your phone with your Homebridge server do so now. The new "Home" App in iOS 10 (beta) should work great, otherwise visit the [Adding Homebridge to iOS](https://www.npmjs.com/package/homebridge#adding-homebridge-to-ios) page for more information.
 
+Once your phone is connected to your Homebridge server the new accessory should show up. As you tell Siri to operate the switch you should see the corresponding values change in your Firebase instance and the ```PerformOnAction()``` and ```PerformOffAction()``` functions should be called.
