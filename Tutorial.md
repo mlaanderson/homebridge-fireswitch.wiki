@@ -1,4 +1,7 @@
 # Widget Tutorial
+
+This tutorial demonstrates how to create a simple widget that runs in NodeJS and listens for changes to a Firebase value. Then the tutorial demonstrates how to connect that widget to a [Homebridge](https://github.com/nfarina/homebridge) server in order to control the widget through Homekit on iOS. 
+
 ## Step 0: Create a Firebase Database
 1. Create an account with [Firebase](https://firebase.google.com/)
 1. Create a new project in Firebase.
